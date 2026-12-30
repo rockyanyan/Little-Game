@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="Little-Game · 经典小游戏合集" width="100%" />
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/8%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/2048-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/browser--game-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/canvas-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # Little-Game · 经典小游戏合集
 
 基于 HTML/CSS/JS 的单文件小游戏，**双击即玩，零依赖、零构建、零联网**。
